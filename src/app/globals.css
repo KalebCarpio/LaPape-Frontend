@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffdf7;
+  --foreground: #1f2933;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-strong: #ffffff;
+  --surface-muted: #fff7df;
+  --line-soft: #f2e7c2;
+  --line-strong: #e8d8a6;
+  --brand: #ffd54f;
+  --brand-strong: #f5b800;
+  --accent: #1d6fd1;
+  --accent-soft: #eaf4ff;
+  --ink-soft: #5b6472;
+  --success-soft: #eafaf4;
+  --danger-soft: #fff1f2;
+  --shadow-soft: 0 18px 40px rgba(170, 127, 19, 0.12);
+  --shadow-card: 0 20px 48px rgba(15, 23, 42, 0.08);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-poppins);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 213, 79, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(29, 111, 209, 0.1), transparent 24%),
+    linear-gradient(180deg, #fffdf7 0%, #fffaf0 38%, #ffffff 100%);
+  color: var(--foreground);
+  font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+::selection {
+  background: rgba(255, 213, 79, 0.45);
+  color: #1f2933;
+}
